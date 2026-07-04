@@ -9,9 +9,9 @@
     },
     {
       "name": "app_links",
-      "rootUri": "file:///Users/adda247/.pub-cache/hosted/pub.dev/app_links-6.4.1",
+      "rootUri": "file:///Users/adda247/.pub-cache/hosted/pub.dev/app_links-6.4.0",
       "packageUri": "lib/",
-      "languageVersion": "3.5"
+      "languageVersion": "3.3"
     },
     {
       "name": "app_links_linux",
@@ -69,9 +69,9 @@
     },
     {
       "name": "device_info_plus",
-      "rootUri": "file:///Users/adda247/.pub-cache/hosted/pub.dev/device_info_plus-12.4.0",
+      "rootUri": "file:///Users/adda247/.pub-cache/hosted/pub.dev/device_info_plus-10.1.2",
       "packageUri": "lib/",
-      "languageVersion": "3.7"
+      "languageVersion": "3.3"
     },
     {
       "name": "device_info_plus_platform_interface",
@@ -135,9 +135,9 @@
     },
     {
       "name": "http",
-      "rootUri": "file:///Users/adda247/.pub-cache/hosted/pub.dev/http-1.6.0",
+      "rootUri": "file:///Users/adda247/.pub-cache/hosted/pub.dev/http-1.2.1",
       "packageUri": "lib/",
-      "languageVersion": "3.4"
+      "languageVersion": "3.3"
     },
     {
       "name": "http_parser",
@@ -225,9 +225,9 @@
     },
     {
       "name": "shared_preferences",
-      "rootUri": "file:///Users/adda247/.pub-cache/hosted/pub.dev/shared_preferences-2.5.5",
+      "rootUri": "file:///Users/adda247/.pub-cache/hosted/pub.dev/shared_preferences-2.3.3",
       "packageUri": "lib/",
-      "languageVersion": "3.9"
+      "languageVersion": "3.4"
     },
     {
       "name": "shared_preferences_android",
@@ -278,6 +278,12 @@
       "languageVersion": "3.1"
     },
     {
+      "name": "sprintf",
+      "rootUri": "file:///Users/adda247/.pub-cache/hosted/pub.dev/sprintf-7.0.0",
+      "packageUri": "lib/",
+      "languageVersion": "2.12"
+    },
+    {
       "name": "stack_trace",
       "rootUri": "file:///Users/adda247/.pub-cache/hosted/pub.dev/stack_trace-1.12.1",
       "packageUri": "lib/",
@@ -315,7 +321,7 @@
     },
     {
       "name": "uuid",
-      "rootUri": "file:///Users/adda247/.pub-cache/hosted/pub.dev/uuid-4.5.3",
+      "rootUri": "file:///Users/adda247/.pub-cache/hosted/pub.dev/uuid-4.4.0",
       "packageUri": "lib/",
       "languageVersion": "3.0"
     },
@@ -333,9 +339,9 @@
     },
     {
       "name": "web",
-      "rootUri": "file:///Users/adda247/.pub-cache/hosted/pub.dev/web-1.1.1",
+      "rootUri": "file:///Users/adda247/.pub-cache/hosted/pub.dev/web-0.5.1",
       "packageUri": "lib/",
-      "languageVersion": "3.4"
+      "languageVersion": "3.3"
     },
     {
       "name": "win32",
@@ -345,9 +351,9 @@
     },
     {
       "name": "win32_registry",
-      "rootUri": "file:///Users/adda247/.pub-cache/hosted/pub.dev/win32_registry-2.1.0",
+      "rootUri": "file:///Users/adda247/.pub-cache/hosted/pub.dev/win32_registry-1.1.5",
       "packageUri": "lib/",
-      "languageVersion": "3.7"
+      "languageVersion": "3.4"
     },
     {
       "name": "xdg_directories",
@@ -359,7 +365,7 @@
       "name": "go_india_tracker",
       "rootUri": "../",
       "packageUri": "lib/",
-      "languageVersion": "3.4"
+      "languageVersion": "3.5"
     }
   ],
   "generator": "pub",

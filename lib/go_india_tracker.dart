@@ -10,12 +10,14 @@ import 'src/fingerprinter.dart';
 class DeepLinkData {
   final bool matchFound;
   final String? shortCode;
+  final String? longUrl;
   final String? targetDestination;
   final Map<String, dynamic>? params;
 
   DeepLinkData({
     required this.matchFound,
     this.shortCode,
+    this.longUrl,
     this.targetDestination,
     this.params,
   });
@@ -28,7 +30,9 @@ class GoIndiaTracker {
   static final StreamController<DeepLinkData> _deepLinkController = StreamController<DeepLinkData>.broadcast();
   static Stream<DeepLinkData> get onDeepLinkReceived => _deepLinkController.stream;
 
-  static Future<void> init({required String sdkKey, required String domain}) async {
+  static Future<void> init({required String sdkKey, String? customDomain}) async {
+    // Default to the central SaaS infrastructure URL unless overridden for testing
+    final domain = customDomain ?? 'http://192.168.1.2:8082';
     _apiClient = ApiClient(domain: domain, sdkKey: sdkKey);
     _appLinks = AppLinks();
 
@@ -89,6 +93,7 @@ class GoIndiaTracker {
         _deepLinkController.add(DeepLinkData(
           matchFound: true,
           shortCode: result['shortCode'],
+          longUrl: result['longUrl'],
           targetDestination: result['destination'],
           params: result['params'],
         ));
@@ -121,6 +126,7 @@ class GoIndiaTracker {
         _deepLinkController.add(DeepLinkData(
           matchFound: true,
           shortCode: result['shortCode'],
+          longUrl: result['longUrl'],
           targetDestination: result['destination'],
           params: result['params'],
         ));

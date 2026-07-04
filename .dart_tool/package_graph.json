@@ -54,15 +54,17 @@
     },
     {
       "name": "uuid",
-      "version": "4.5.3",
+      "version": "4.4.0",
       "dependencies": [
         "crypto",
-        "fixnum"
+        "fixnum",
+        "meta",
+        "sprintf"
       ]
     },
     {
       "name": "app_links",
-      "version": "6.4.1",
+      "version": "6.4.0",
       "dependencies": [
         "app_links_linux",
         "app_links_platform_interface",
@@ -72,7 +74,7 @@
     },
     {
       "name": "shared_preferences",
-      "version": "2.5.5",
+      "version": "2.3.3",
       "dependencies": [
         "flutter",
         "shared_preferences_android",
@@ -85,7 +87,7 @@
     },
     {
       "name": "device_info_plus",
-      "version": "12.4.0",
+      "version": "10.1.2",
       "dependencies": [
         "device_info_plus_platform_interface",
         "ffi",
@@ -100,7 +102,7 @@
     },
     {
       "name": "http",
-      "version": "1.6.0",
+      "version": "1.2.1",
       "dependencies": [
         "async",
         "http_parser",
@@ -215,6 +217,11 @@
       "dependencies": []
     },
     {
+      "name": "sprintf",
+      "version": "7.0.0",
+      "dependencies": []
+    },
+    {
       "name": "crypto",
       "version": "3.0.7",
       "dependencies": [
@@ -308,10 +315,9 @@
     },
     {
       "name": "win32_registry",
-      "version": "2.1.0",
+      "version": "1.1.5",
       "dependencies": [
         "ffi",
-        "meta",
         "win32"
       ]
     },
@@ -324,7 +330,7 @@
     },
     {
       "name": "web",
-      "version": "1.1.1",
+      "version": "0.5.1",
       "dependencies": []
     },
     {
