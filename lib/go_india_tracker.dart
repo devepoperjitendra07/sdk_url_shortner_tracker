@@ -32,7 +32,7 @@ class GoIndiaTracker {
 
   static Future<void> init({required String sdkKey, String? customDomain}) async {
     // Default to the central SaaS infrastructure URL unless overridden for testing
-    final domain = customDomain ?? 'http://192.168.1.2:8082';
+    final domain = customDomain ?? 'http://192.168.64.4:8082';
     _apiClient = ApiClient(domain: domain, sdkKey: sdkKey);
     _appLinks = AppLinks();
 
