@@ -11,12 +11,12 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  http: 1.2.1
-  device_info_plus: 10.1.2
-  shared_preferences: 2.3.3
-  app_links: 6.4.0
-  uuid: 4.4.0
-  android_play_install_referrer: 0.4.0
+  http: ^1.2.1
+  device_info_plus: ">=10.1.2 <13.0.0"
+  shared_preferences: ">=2.3.3 <3.0.0"
+  app_links: ^6.3.0
+  uuid: ^4.4.0
+  android_play_install_referrer: ^0.4.0
 
 #dependency_overrides:
 #  path: 1.9.0
